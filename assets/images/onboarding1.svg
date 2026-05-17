@@ -1,0 +1,181 @@
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bgGlow1" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#2a1a0e"/>
+      <stop offset="100%" stop-color="#0C0F14"/>
+    </radialGradient>
+    <radialGradient id="cupGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D17842" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#D17842" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="liquidGrad" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#6b3a1f"/>
+      <stop offset="60%" stop-color="#3d1f0a"/>
+      <stop offset="100%" stop-color="#1a0d04"/>
+    </radialGradient>
+    <radialGradient id="foamGrad" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#c49a6c"/>
+      <stop offset="50%" stop-color="#a0724a"/>
+      <stop offset="100%" stop-color="#7a5235"/>
+    </radialGradient>
+    <filter id="softBlur">
+      <feGaussianBlur stdDeviation="2.5"/>
+    </filter>
+    <filter id="glowFilter">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1080" height="1920" fill="url(#bgGlow1)"/>
+
+  <!-- Subtle grain dots -->
+  <circle cx="120" cy="180" r="2" fill="#D17842" opacity="0.25"/>
+  <circle cx="960" cy="220" r="1.5" fill="#D17842" opacity="0.2"/>
+  <circle cx="80" cy="600" r="1" fill="#D17842" opacity="0.15"/>
+  <circle cx="1000" cy="700" r="2" fill="#D17842" opacity="0.18"/>
+  <circle cx="200" cy="1400" r="1.5" fill="#D17842" opacity="0.12"/>
+  <circle cx="880" cy="1350" r="2" fill="#D17842" opacity="0.15"/>
+  <circle cx="540" cy="120" r="1.5" fill="#D17842" opacity="0.2"/>
+  <circle cx="300" cy="900" r="1" fill="#ffffff" opacity="0.06"/>
+  <circle cx="800" cy="950" r="1.5" fill="#ffffff" opacity="0.05"/>
+
+  <!-- Large ambient glow behind cup -->
+  <ellipse cx="540" cy="780" rx="380" ry="340" fill="url(#cupGlow)"/>
+
+  <!-- Decorative ring circles -->
+  <circle cx="540" cy="780" r="310" fill="none" stroke="#D17842" stroke-width="1" opacity="0.12"/>
+  <circle cx="540" cy="780" r="370" fill="none" stroke="#D17842" stroke-width="0.5" opacity="0.07"/>
+  <circle cx="540" cy="780" r="430" fill="none" stroke="#D17842" stroke-width="0.5" opacity="0.05"/>
+
+  <!-- Saucer shadow -->
+  <ellipse cx="540" cy="1010" rx="240" ry="22" fill="#000000" opacity="0.45"/>
+
+  <!-- SAUCER -->
+  <ellipse cx="540" cy="990" rx="230" ry="28" fill="#2a1a0e"/>
+  <ellipse cx="540" cy="982" rx="230" ry="22" fill="#3d2510"/>
+  <ellipse cx="540" cy="978" rx="220" ry="18" fill="#4a2d14"/>
+  <!-- saucer rim highlight -->
+  <ellipse cx="540" cy="968" rx="218" ry="14" fill="none" stroke="#7a5235" stroke-width="1.5" opacity="0.5"/>
+  <!-- saucer center indent -->
+  <ellipse cx="540" cy="975" rx="75" ry="9" fill="#2a1a0e" opacity="0.6"/>
+
+  <!-- CUP BODY -->
+  <!-- Main cup shape - wide top, tapered bottom -->
+  <path d="M 320 720 Q 300 820 330 940 Q 350 980 540 985 Q 730 980 750 940 Q 780 820 760 720 Z"
+        fill="#1a0d04"/>
+  <!-- Cup outer surface gradient overlay -->
+  <path d="M 325 725 Q 305 825 335 942 Q 355 978 540 983 Q 725 978 745 942 Q 775 825 755 725 Z"
+        fill="#3d2008" opacity="0.5"/>
+  <!-- Cup highlight left -->
+  <path d="M 340 730 Q 320 820 345 920 Q 360 950 420 960 Q 380 940 370 880 Q 355 800 365 730 Z"
+        fill="#6b3820" opacity="0.6"/>
+  <!-- Cup light edge highlight -->
+  <path d="M 330 730 Q 312 820 338 935" fill="none" stroke="#8a4a28" stroke-width="3" opacity="0.4"/>
+
+  <!-- Cup rim - ellipse at top -->
+  <ellipse cx="540" cy="720" rx="220" ry="32" fill="#4a2810"/>
+  <ellipse cx="540" cy="715" rx="220" ry="28" fill="#5d3318"/>
+  <!-- Rim inner -->
+  <ellipse cx="540" cy="712" rx="210" ry="24" fill="#2a1508"/>
+  <!-- Rim highlight -->
+  <path d="M 360 707 Q 450 698 540 698 Q 630 698 720 707" fill="none" stroke="#9a6035" stroke-width="2" opacity="0.6"/>
+
+  <!-- COFFEE LIQUID inside cup -->
+  <ellipse cx="540" cy="718" rx="200" ry="22" fill="url(#liquidGrad)"/>
+
+  <!-- LATTE ART on coffee surface -->
+  <!-- Base crema layer -->
+  <ellipse cx="540" cy="718" rx="190" ry="20" fill="#7a4a22"/>
+  <ellipse cx="540" cy="716" rx="182" ry="18" fill="#8a5828"/>
+
+  <!-- Rosetta / leaf latte art -->
+  <!-- Center stalk -->
+  <path d="M 540 705 Q 540 715 540 730" fill="none" stroke="#c49a6c" stroke-width="2.5" opacity="0.85"/>
+  <!-- Leaf shapes -->
+  <path d="M 540 708 Q 525 711 515 717 Q 530 713 540 708" fill="#c49a6c" opacity="0.8"/>
+  <path d="M 540 708 Q 555 711 565 717 Q 550 713 540 708" fill="#c49a6c" opacity="0.8"/>
+  <path d="M 540 712 Q 520 716 508 723 Q 524 717 540 712" fill="#c49a6c" opacity="0.75"/>
+  <path d="M 540 712 Q 560 716 572 723 Q 556 717 540 712" fill="#c49a6c" opacity="0.75"/>
+  <path d="M 540 716 Q 516 721 502 729 Q 519 722 540 716" fill="#c49a6c" opacity="0.7"/>
+  <path d="M 540 716 Q 564 721 578 729 Q 561 722 540 716" fill="#c49a6c" opacity="0.7"/>
+  <path d="M 540 720 Q 513 726 498 735" fill="none" stroke="#c49a6c" stroke-width="1.5" opacity="0.6"/>
+  <path d="M 540 720 Q 567 726 582 735" fill="none" stroke="#c49a6c" stroke-width="1.5" opacity="0.6"/>
+  <!-- Heart at top of rosetta -->
+  <path d="M 535 704 Q 530 699 525 703 Q 520 707 535 714 Q 550 707 545 703 Q 540 699 535 704" fill="#d4aa72" opacity="0.9"/>
+
+  <!-- HANDLE -->
+  <path d="M 748 760 Q 840 760 845 810 Q 850 860 760 870" fill="none" stroke="#4a2810" stroke-width="28" stroke-linecap="round"/>
+  <path d="M 748 760 Q 835 762 840 812 Q 844 858 758 868" fill="none" stroke="#6b3820" stroke-width="14" stroke-linecap="round"/>
+  <!-- Handle highlight -->
+  <path d="M 750 763 Q 830 767 834 813 Q 838 854 762 863" fill="none" stroke="#8a4a28" stroke-width="3" opacity="0.4"/>
+
+  <!-- STEAM wisps -->
+  <!-- Steam 1 - left -->
+  <path d="M 450 700 Q 435 665 448 630 Q 462 595 445 558 Q 428 522 443 485"
+        fill="none" stroke="#D17842" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+  <path d="M 450 700 Q 435 665 448 630 Q 462 595 445 558 Q 428 522 443 485"
+        fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" opacity="0.2"/>
+
+  <!-- Steam 2 - center -->
+  <path d="M 540 695 Q 522 652 537 610 Q 553 568 535 524 Q 517 480 532 438"
+        fill="none" stroke="#D17842" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+  <path d="M 540 695 Q 522 652 537 610 Q 553 568 535 524 Q 517 480 532 438"
+        fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.22"/>
+
+  <!-- Steam 3 - right -->
+  <path d="M 628 700 Q 645 662 630 624 Q 614 586 632 548 Q 650 510 633 472"
+        fill="none" stroke="#D17842" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+  <path d="M 628 700 Q 645 662 630 624 Q 614 586 632 548 Q 650 510 633 472"
+        fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" opacity="0.2"/>
+
+  <!-- Steam glow dots at tops -->
+  <circle cx="443" cy="480" r="8" fill="#D17842" opacity="0.25" filter="url(#softBlur)"/>
+  <circle cx="532" cy="432" r="12" fill="#D17842" opacity="0.3" filter="url(#softBlur)"/>
+  <circle cx="633" cy="468" r="8" fill="#D17842" opacity="0.25" filter="url(#softBlur)"/>
+
+  <!-- Coffee bean decorations - floating -->
+  <!-- Bean 1 top left -->
+  <g transform="translate(180, 340) rotate(-25)">
+    <ellipse cx="0" cy="0" rx="28" ry="18" fill="#4a2810" opacity="0.7"/>
+    <path d="M 0 -16 Q 8 0 0 16" fill="none" stroke="#2a1508" stroke-width="2" opacity="0.8"/>
+  </g>
+  <!-- Bean 2 top right -->
+  <g transform="translate(900, 400) rotate(30)">
+    <ellipse cx="0" cy="0" rx="24" ry="15" fill="#5d3318" opacity="0.6"/>
+    <path d="M 0 -13 Q 7 0 0 13" fill="none" stroke="#3d2008" stroke-width="2" opacity="0.8"/>
+  </g>
+  <!-- Bean 3 bottom left -->
+  <g transform="translate(155, 1100) rotate(15)">
+    <ellipse cx="0" cy="0" rx="22" ry="14" fill="#4a2810" opacity="0.5"/>
+    <path d="M 0 -12 Q 6 0 0 12" fill="none" stroke="#2a1508" stroke-width="1.5" opacity="0.8"/>
+  </g>
+  <!-- Bean 4 bottom right -->
+  <g transform="translate(920, 1050) rotate(-20)">
+    <ellipse cx="0" cy="0" rx="26" ry="16" fill="#5d3318" opacity="0.5"/>
+    <path d="M 0 -14 Q 8 0 0 14" fill="none" stroke="#3d2008" stroke-width="2" opacity="0.8"/>
+  </g>
+
+  <!-- Star/sparkle accents -->
+  <g transform="translate(200, 580)" opacity="0.6">
+    <line x1="-8" y1="0" x2="8" y2="0" stroke="#D17842" stroke-width="1.5"/>
+    <line x1="0" y1="-8" x2="0" y2="8" stroke="#D17842" stroke-width="1.5"/>
+    <line x1="-5" y1="-5" x2="5" y2="5" stroke="#D17842" stroke-width="1"/>
+    <line x1="5" y1="-5" x2="-5" y2="5" stroke="#D17842" stroke-width="1"/>
+  </g>
+  <g transform="translate(875, 520)" opacity="0.5">
+    <line x1="-6" y1="0" x2="6" y2="0" stroke="#D17842" stroke-width="1.5"/>
+    <line x1="0" y1="-6" x2="0" y2="6" stroke="#D17842" stroke-width="1.5"/>
+  </g>
+  <g transform="translate(150, 760)" opacity="0.4">
+    <line x1="-5" y1="0" x2="5" y2="0" stroke="#ffffff" stroke-width="1"/>
+    <line x1="0" y1="-5" x2="0" y2="5" stroke="#ffffff" stroke-width="1"/>
+  </g>
+  <g transform="translate(940" opacity="0.4">
+  </g>
+
+  <!-- Bottom gradient fade -->
+  <rect x="0" y="1300" width="1080" height="620" fill="#0C0F14"/>
+  <rect x="0" y="1150" width="1080" height="200" fill="url(#bgGlow1)" opacity="0.6"/>
+</svg>
